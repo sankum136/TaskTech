@@ -1,0 +1,52 @@
+/* Main 2-column layout */
+.dashboard-layout {
+    display: flex;
+    gap: 40px;
+    padding: 40px 60px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  /* Left section */
+  .dashboard-left {
+    flex: 1;
+    max-width: 420px;
+  }
+  
+  /* Right section */
+  .dashboard-right {
+    flex: 2;
+    max-width: 650px;
+  }
+  
+  /* Center the Clear button */
+  .clear-btn {
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: none;
+    background: #ff6b6b;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+  }
+  
+  .clear-btn:hover {
+    background: #e75959;
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive for mobile */
+  @media (max-width: 900px) {
+    .dashboard-layout {
+      flex-direction: column;
+      padding: 20px;
+    }
+  
+    .dashboard-left,
+    .dashboard-right {
+      max-width: 100%;
+    }
+  }
+  

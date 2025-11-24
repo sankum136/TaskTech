@@ -1,0 +1,135 @@
+.footer {
+    width: 100%;
+    background: #0d0f18;
+    color: white;
+    padding: 60px 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Left Section */
+  .footer-left {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-logo {
+    width: 60px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-title {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .footer-title span {
+    background: linear-gradient(90deg, #a060ff, #ff68d8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .footer-subtext {
+    color: #bbb;
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  
+  /* Quick Links (NO WHITE BOXES) */
+  .footer-links {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .footer-links h3 {
+    margin-bottom: 14px;
+    font-size: 20px;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links ul li {
+    margin: 8px 0;
+  }
+  
+  /* Clean link style */
+  .footer-links ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 16px;
+    padding: 4px 0;
+    display: inline-block;
+    transition: 0.2s ease-in-out;
+  }
+  
+  /* Hover effect */
+  .footer-links ul li a:hover {
+    color: white;
+    padding-left: 8px;
+  }
+  
+  /* Contact Section */
+  .footer-contact {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-contact h3 {
+    margin-bottom: 14px;
+    font-size: 20px;
+  }
+  
+  .footer-contact p {
+    margin: 6px 0;
+    color: #ccc;
+    font-size: 16px;
+  }
+  
+  /* Social icons */
+  .footer-social {
+    margin-top: 10px;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .footer-social a {
+    color: #ccc;
+    font-size: 22px;
+    transition: 0.2s;
+  }
+  
+  .footer-social a:hover {
+    color: #fff;
+    transform: translateY(-3px);
+  }
+  
+  /* Bottom copyright */
+  .footer-bottom {
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+    color: #aaa;
+    font-size: 14px;
+    border-top: 1px solid #222;
+    padding-top: 12px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .footer {
+      text-align: center;
+      gap: 30px;
+    }
+  
+    .footer-social {
+      justify-content: center;
+    }
+  }
+  

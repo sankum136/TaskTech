@@ -1,0 +1,120 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left Image */
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img {
+  width: 260px;
+  animation: floatUpDown 4s ease-in-out infinite;
+  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.15));
+}
+
+@keyframes floatUpDown {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Right Content */
+.about-right {
+  flex: 1;
+  max-width: 580px;
+}
+
+.about-title {
+  font-size: 36px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #111;
+}
+
+.about-title span {
+  background: linear-gradient(90deg, #a060ff, #ff68d8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-text {
+  font-size: 17px;
+  color: #444;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+/* Button */
+.about-btn {
+  background: linear-gradient(90deg, #a060ff, #ff68d8);
+  padding: 12px 26px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+  outline: none;
+}
+
+.about-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .about-img {
+    width: 200px;
+  }
+
+  .about-right {
+    max-width: 90%;
+  }
+}
+/* Earth background with color-changing hologram effect */
+.about::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../assets/earth.png") center/contain no-repeat;
+    opacity: 0.22;
+    animation: earthSpin 25s linear infinite,
+               earthColorShift 10s linear infinite;
+    z-index: -3;
+    transform-origin: center;
+  }
+  
+  /* Optional slow rotation */
+  @keyframes earthSpin {
+    from { transform: rotate(0deg) scale(1.08); }
+    to   { transform: rotate(360deg) scale(1.08); }
+  }
+  
+  /* 🔥 Color changing effect */
+  @keyframes earthColorShift {
+    0%   { filter: hue-rotate(0deg) brightness(1.05); }
+    25%  { filter: hue-rotate(90deg) brightness(1.1); }
+    50%  { filter: hue-rotate(180deg) brightness(1.15); }
+    75%  { filter: hue-rotate(270deg) brightness(1.1); }
+    100% { filter: hue-rotate(360deg) brightness(1.05); }
+  }
+  

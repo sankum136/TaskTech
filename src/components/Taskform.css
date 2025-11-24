@@ -1,0 +1,100 @@
+/* Center wrapper */
+#inp {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+}
+
+/* Glass Card */
+.task-form {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  padding: 26px 30px;
+  border-radius: 22px;
+  box-shadow:
+      0 12px 30px rgba(0,0,0,0.07),
+      0 25px 45px rgba(0,0,0,0.06);
+  animation: fadeUp 0.6s ease-out;
+}
+
+/* Fade animation */
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Top Row (input + button) */
+.top-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* Input */
+.top-row input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid rgba(200,200,200,0.6);
+  background: rgba(255,255,255,0.85);
+  font-size: 16px;
+  transition: 0.25s;
+}
+
+.top-row input:focus {
+  border-color: #a060ff;
+  box-shadow: 0 0 8px rgba(160,96,255,0.4);
+}
+
+/* Button */
+.top-row button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #ff68d8, #a060ff);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.top-row button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Dropdown row */
+.select-row {
+  margin-top: 18px;
+  display: flex;
+  gap: 14px;
+}
+
+/* Dropdowns */
+.select-row select {
+  flex: 1;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 14px;
+  border: 2px solid rgba(200,200,200,0.6);
+  background: rgba(255,255,255,0.85);
+  transition: 0.25s;
+}
+
+.select-row select:focus {
+  border-color: #a060ff;
+  box-shadow: 0 0 8px rgba(160,96,255,0.4);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .top-row {
+    flex-direction: column;
+  }
+  .select-row {
+    flex-direction: column;
+  }
+}
