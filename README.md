@@ -5,7 +5,7 @@
 Built with **React + Vite**, beautiful UI, progress tracking, animations, and more.
 
 <img src="Screenshot%202025-11-24%20184907.png" width="850" />
-Live Link -> 
+Live Link -> https://tasktech.netlify.app/
 
 ---
 
