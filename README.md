@@ -1,21 +1,69 @@
-<<<<<<< HEAD
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🚀 TaskTech  
+### A Modern & Smart Task Management System  
+Built with **React + Vite**, beautiful UI, progress tracking, animations, and more.
 
-Currently, two official plugins are available:
+<img src="Screenshot%202025-11-24%20184907.png" width="850" />
+Live Link -> 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 About TaskTech
+TaskTech is a clean and modern **task management system** designed to help users stay productive, organized, and efficient.  
+It includes real-time progress tracking, category & priority sorting, animations, and a futuristic UI.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# TaskTech
-TaskTech is a smart task management system that helps users organize work, track progress, set priorities, and boost productivity with a clean and modern UI.
->>>>>>> adef91c9a04c8ce1a3d55a2b5297d537a689a0c2
+## ✨ Features
+- 📝 Add, complete, and delete tasks  
+- 🔄 Real-time progress tracking  
+- 🎯 Circular progress animation  
+- 🧩 Category & priority management  
+- 💎 Modern neumorphism + glass UI  
+- 🌍 Animated background effects  
+- 📱 Fully responsive  
+- ⚡ Built with Vite (super fast)
+
+---
+
+## 🎥 Preview (GIF)
+> _Animated interface preview_
+
+![TaskTech Preview](tasktech_preview.gif)
+
+---
+
+## 🖼️ Screenshot
+Below is a preview of the TaskTech UI:
+
+![TaskTech Screenshot](Screenshot%202025-11-24%20184907.png)
+
+---
+
+## 🛠️ Tech Stack
+- **React**  
+- **Vite**  
+- **JavaScript (ES6+)**  
+- **CSS / Glassmorphism / Animations**  
+
+---
+
+## 📥 Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/sankum136/TaskTech.git
+
+# Navigate into the project
+cd TaskTech
+
+# Install dependencies
+npm install
+
+# Start the dev server
+npm run dev
+
+MIT License
